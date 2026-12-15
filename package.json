@@ -61,5 +61,13 @@
         "@deepseek-ai/dsh-client-ui-conversation"
       ]
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Musk-fanX/dsh-vbrain.git"
+  },
+  "homepage": "https://github.com/Musk-fanX/dsh-vbrain#readme",
+  "bugs": {
+    "url": "https://github.com/Musk-fanX/dsh-vbrain/issues"
   }
 }
