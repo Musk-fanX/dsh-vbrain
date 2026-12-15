@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      width: 340px;
+      margin: 0;
+      padding: 14px 16px 16px;
+      font: 13px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    }
+    h1 { margin: 0 0 2px; font-size: 14px; letter-spacing: .04em; }
+    .sub { color: #888; font-size: 11px; margin-bottom: 12px; }
+    .title { font-weight: 600; margin-bottom: 2px; word-break: break-all; }
+    .url { color: #888; font-size: 11px; margin-bottom: 10px; word-break: break-all; }
+    textarea {
+      width: 100%; box-sizing: border-box; min-height: 62px; resize: vertical;
+      padding: 7px 9px; border-radius: 8px; border: 1px solid rgba(128,128,128,.35);
+      background: transparent; color: inherit; font: inherit;
+    }
+    input[type="password"], input[type="text"] {
+      width: 100%; box-sizing: border-box; padding: 6px 9px; border-radius: 8px;
+      border: 1px solid rgba(128,128,128,.35); background: transparent; color: inherit; font: inherit;
+    }
+    label { display: block; font-size: 11px; color: #888; margin: 10px 0 4px; }
+    button {
+      margin-top: 12px; width: 100%; padding: 9px 12px; border-radius: 9px; border: none;
+      background: #0284c7; color: #fff; font: inherit; font-weight: 600; cursor: pointer;
+    }
+    button:disabled { opacity: .6; cursor: default; }
+    button.secondary { background: transparent; color: #0284c7; border: 1px solid rgba(2,132,199,.4); margin-top: 6px; }
+    .result { margin-top: 10px; font-size: 12px; min-height: 18px; word-break: break-all; }
+    .ok { color: #0284c7; }
+    .err { color: #dc2626; }
+    .row { display: flex; gap: 8px; align-items: center; }
+    details { margin-top: 8px; }
+    summary { cursor: pointer; font-size: 11px; color: #888; }
+  </style>
+</head>
+<body>
+  <h1>剪藏到第二大脑</h1>
+  <div class="sub">写进 brain/notes/clips，并自动入库</div>
+
+  <div class="title" id="title">读取中…</div>
+  <div class="url" id="url"></div>
+
+  <label for="note">我的想法（可选）</label>
+  <textarea id="note" placeholder="为什么存它？一句话就行"></textarea>
+
+  <button id="save">保存到第二大脑</button>
+  <div class="result" id="result"></div>
+
+  <details id="settings">
+    <summary>连接设置</summary>
+    <label for="token">访问令牌（brain/plugin/.clip-token 的内容）</label>
+    <input id="token" type="text" placeholder="粘贴令牌" />
+    <button class="secondary" id="saveToken">保存令牌</button>
+  </details>
+
+  <script src="popup.js"></script>
+</body>
+</html>
