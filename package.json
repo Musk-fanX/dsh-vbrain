@@ -1,6 +1,6 @@
 {
   "name": "dsh-vbrain",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "第二大脑插件：云端笔记的语义召回、概念场、记忆场、联想脉冲与引用角标",
   "license": "AGPL-3.0-only",
   "author": {
