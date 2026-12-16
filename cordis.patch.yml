@@ -1,4 +1,4 @@
 - insert:
     - id: dsh-brain
-      name: '@local/dsh-brain'
+      name: 'dsh-brain'
       config: {}
